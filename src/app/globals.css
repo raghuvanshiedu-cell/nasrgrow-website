@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-emerald: #047857;
+  --color-emerald-dark: #065f46;
+  --color-forest: #052e2b;
+  --color-amber: #f59e0b;
+  --color-amber-dark: #b45309;
+  --color-mint: #f0fdf4;
+  --color-charcoal: #1f2937;
+}
+html { scroll-behavior: smooth; }
+body { color: var(--color-charcoal); background: #fff; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-emerald); color: #fff; }
